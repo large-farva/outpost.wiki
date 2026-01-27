@@ -6,8 +6,6 @@ Outpost is a **Fedora Kinoite–based immutable desktop** designed for environme
 
 This wiki documents how Outpost works, how to use it, and how to troubleshoot the system effectively.
 
----
-
 ## What Is Outpost?
 
 Outpost is:
