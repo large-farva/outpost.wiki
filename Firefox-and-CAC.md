@@ -14,8 +14,6 @@ This is a deliberate choice:
 
 Flatpak browsers are sandboxed and do not have access to system PKCS#11 modules or the host trust store in a way that supports CAC.
 
----
-
 ## NSS and PKCS#11 in Firefox
 
 Firefox uses **NSS (Network Security Services)** for cryptography and certificate handling.
@@ -26,8 +24,6 @@ For CAC authentication, NSS needs access to a PKCS#11 provider that exposes:
 * Private keys protected by the CAC
 
 On Outpost, this access is provided indirectly through `p11-kit`.
-
----
 
 ## p11-kit and the "Missing CAC Module"
 
@@ -47,8 +43,6 @@ On Fedora-based systems:
 
 The presence of `p11-kit-proxy` indicates that PKCS#11 integration is working.
 
----
-
 ## PIN Prompts and Certificate Selection
 
 When accessing a CAC-enabled site:
@@ -65,8 +59,6 @@ This avoids silent or incorrect certificate selection.
 
 If you are never prompted for a PIN, the problem is usually below the browser layer.
 
----
-
 ## Automatic Module Registration
 
 Outpost includes a small user-level service that ensures Firefox can see PKCS#11 providers.
@@ -78,8 +70,6 @@ At login:
 * No manual module loading is normally required
 
 This service is intentionally conservative and idempotent. It does not attempt to override Fedora defaults.
-
----
 
 ## Manual Module Loading (Usually Unnecessary)
 
@@ -97,8 +87,6 @@ If manual loading is required:
 
 If this is required consistently, it indicates a deeper integration issue and should be reported.
 
----
-
 ## Flatpak Browsers
 
 Flatpak browsers are not supported for CAC authentication.
@@ -110,8 +98,6 @@ This is not specific to Outpost. The sandboxing model prevents reliable access t
 * Host trust configuration
 
 If CAC authentication is required, use the RPM version of Firefox.
-
----
 
 ## Diagnosing Firefox-Specific Issues
 
