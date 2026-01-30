@@ -146,12 +146,3 @@ When diagnosing CAC issues:
 3. Use the diagnostic tools appropriate to that layer
 
 The **CAC Diagnostics** page builds directly on this model and maps common failures to specific checks.
-
----
-
-## Related Pages
-
-* CAC Diagnostics
-* Firefox and CAC
-* Trust Store and Certificates
-* Network and Captive Portals
