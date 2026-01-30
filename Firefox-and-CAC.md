@@ -2,8 +2,6 @@ This page describes how Firefox interacts with CAC on Outpost, what normal behav
 
 The goal is to explain *why Firefox behaves the way it does*, not to provide browser-specific workarounds.
 
----
-
 ## Why Firefox (RPM)
 
 Outpost supports CAC authentication in **Firefox installed as an RPM**.
