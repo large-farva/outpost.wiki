@@ -89,4 +89,4 @@ If:
 * Non-CAC HTTPS sites load normally
 * CAC-enabled sites still fail
 
-Then return to the CAC diagnostics pages and investigate the trust or middleware layers.
+Then return to **CAC Diagnostics** and investigate the trust or middleware layers.
