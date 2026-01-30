@@ -7,6 +7,7 @@ This wiki intentionally contains more detail than the repository README. If you 
 ## What Outpost Is
 
 Outpost is:
+- Suitable for daily use
 - An **immutable**, **image-based** Fedora Kinoite desktop
 - Designed for **CAC / PKI-centric workflows**
 - Audit-friendly and source-transparent
