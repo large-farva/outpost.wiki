@@ -2,8 +2,6 @@ This page is a practical companion to the **CAC Overview**. It focuses on diagno
 
 The key idea is simple: **do not debug everything at once**. Identify the failing layer, verify it works, then move upward.
 
----
-
 ## Quick Triage
 
 If something is not working, start here:
@@ -15,8 +13,6 @@ cac-check
 This command performs a basic readiness check and catches the most common configuration problems. It does not test hardware or network connectivity.
 
 If `cac-check` reports failures, address those first.
-
----
 
 ## Layer-by-Layer Diagnostics
 
@@ -148,8 +144,6 @@ If they do not:
 
 Trust issues are independent of reader or card detection.
 
----
-
 ## Common Pitfalls
 
 ### PC/SC looks idle or inactive
@@ -167,8 +161,6 @@ Firefox typically shows `p11-kit-proxy` instead of individual PKCS#11 modules. T
 ### Flatpak browsers do not work
 
 Flatpak browsers are sandboxed and do not have access to system PKCS#11 modules. This is expected behavior and not a misconfiguration.
-
----
 
 ## Diagnostic Philosophy
 
