@@ -2,8 +2,6 @@ This page explains how Common Access Card (CAC) support works on Outpost. It foc
 
 The intent is not to provide step-by-step instructions, but to give you a mental model that makes troubleshooting straightforward.
 
----
-
 ## The Smart Card Stack (From the Bottom Up)
 
 CAC support on a Linux desktop is not a single feature; it is a stack of cooperating components. When CAC authentication works, each of these layers is doing its job.
@@ -88,8 +86,6 @@ Because of this, you may **not** see a module named "CAC Module" in Firefox. Ins
 
 This does not indicate a problem.
 
----
-
 ## Trust and Certificates
 
 CAC authentication usually involves two distinct things:
@@ -103,8 +99,6 @@ Outpost handles trust separately from the smart card stack itself.
 * Applications that respect the system trust store (including Firefox) inherit that trust
 
 If CAC authentication fails with certificate or trust errors, the issue is usually in the trust layer, not the card reader.
-
----
 
 ## Common Points of Confusion
 
@@ -134,8 +128,6 @@ Most issues fall into one of these categories:
 * Missing or unsupported vendor-specific readers
 
 Outpost intentionally supports CCID-compatible readers via standard drivers.
-
----
 
 ## How to Use This Information
 
