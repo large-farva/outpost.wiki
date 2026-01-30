@@ -1,5 +1,3 @@
-# Outpost Wiki
-
 Welcome.
 
 Outpost is a Fedora Kinoite–based immutable desktop image designed for environments that require **Common Access Card (CAC)** authentication and DoD PKI trust out of the box. This wiki exists to document *how Outpost works*, *how to diagnose issues*, and *why certain design decisions were made*.
