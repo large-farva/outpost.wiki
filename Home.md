@@ -1,39 +1,28 @@
 # Outpost Wiki
 
-Welcome to the Outpost Wiki.
+Welcome.
 
-Outpost is a **Fedora Kinoite–based immutable desktop** designed for environments that require **Common Access Card (CAC)** authentication, strong PKI integration, and a clean, professional KDE experience with **minimal post-install configuration**.
+Outpost is a Fedora Kinoite–based immutable desktop image designed for environments that require **Common Access Card (CAC)** authentication and DoD PKI trust out of the box. This wiki exists to document *how Outpost works*, *how to diagnose issues*, and *why certain design decisions were made*.
 
-This wiki documents how Outpost works, how to use it, and how to troubleshoot the system effectively.
+This wiki intentionally contains more detail than the repository README. If you are new to the project, start with the README first.
 
-## What Is Outpost?
+## What Outpost Is
 
 Outpost is:
-- An immutable, image-based **Fedora** desktop
-- Built with **BlueBuild**
-- Focused on **DoD / CAC / PKI** workflows
-- Designed to work out of the box with Firefox (RPM) and OpenSC
-- Opinionated, but **non-destructive** to user customizations
+- An **immutable**, **image-based** Fedora Kinoite desktop
+- Designed for **CAC / PKI-centric workflows**
+- Audit-friendly and source-transparent
 
-Outpost is **not**:
-- A general-purpose Fedora remix
+## What Outpost Is Not
+Outpost is not:
+- A replacement for proprietary CAC middleware
 - A theming experiment
-- A Flatpak-only browser environment
+- A Flatpak-first browser environment
 
-## Design Principles
+## Design Philosophy
 Outpost follows a few core principles:
-
-### Immutable First
-All system configuration is done at build time, not by post-install scripts.
-
-### CAC Must "Just Work"
-Smart card middleware, PKCS#11, and trust anchors are present by default.
-
-### Professional Defaults
-New users get a polished, distro-quality KDE experience.
-
-### Auditability
-Certificates, scripts, and configuration are explicit and inspectable.
+- **No magic** - behavior should be observable and explainable
+- **Clarity over cleverness** - simple solutions are preferred
 
 ## Quick Links
 - Installation & Rebase → Getting Started
